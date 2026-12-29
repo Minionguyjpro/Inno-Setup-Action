@@ -15,7 +15,7 @@ inputs:
   install_latest:
     description: 'Set to true to download and install the latest Inno Setup from the installer URL before running.'
     required: false
-    default: 'false'
+    default: 'true'
   installer_url:
     description: 'Optional Inno Setup installer URL. When omitted, the latest x64 installer is discovered from GitHub Releases.'
     required: false
